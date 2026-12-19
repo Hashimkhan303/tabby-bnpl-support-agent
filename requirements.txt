@@ -4,3 +4,5 @@ scikit-learn
 pandas
 numpy
 python-dotenv
+fastapi
+uvicorn
