@@ -1,4 +1,5 @@
 import logging
+import uuid
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException, Request
@@ -7,7 +8,7 @@ from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
 from slowapi.util import get_remote_address
 
-from app import config
+from app import config, db
 from app.agent import answer_question
 
 logging.basicConfig(
@@ -18,11 +19,18 @@ logger = logging.getLogger("bnpl_api")
 
 limiter = Limiter(key_func=get_remote_address)
 
+MAX_HISTORY_MESSAGES = 10
+
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     if not config.get_api_key():
         raise RuntimeError("GROQ_API_KEY is missing. Add it to your .env file.")
+    try:
+        db.init_db()
+        logger.info("database ready")
+    except Exception as e:
+        logger.error("database unavailable at startup | %s", type(e).__name__)
     logger.info("startup check passed | model=%s", config.MODEL_NAME)
     yield
 
@@ -32,20 +40,16 @@ app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 
 
-class Message(BaseModel):
-    role: str
-    content: str
-
-
 class ChatRequest(BaseModel):
     message: str = Field(min_length=1, max_length=1000)
-    history: list[Message] = []
+    conversation_id: str | None = Field(default=None, max_length=100)
 
 
 class ChatResponse(BaseModel):
     reply: str
     escalated: bool
     sources: list[int]
+    conversation_id: str
     response_time: float | None = None
     tokens_used: int | None = None
 
@@ -56,11 +60,18 @@ def health():
 
 
 @app.post("/chat", response_model=ChatResponse)
-@limiter.limit("5/minute")
+@limiter.limit("20/minute")
 def chat(request: Request, req: ChatRequest):
-    history = [m.model_dump() for m in req.history]
-    logger.info("chat request | message_length=%d | history_messages=%d",
-                len(req.message), len(history))
+    conversation_id = req.conversation_id or str(uuid.uuid4())
+
+    try:
+        history = db.get_conversation(conversation_id)[-MAX_HISTORY_MESSAGES:]
+    except Exception as e:
+        logger.error("could not load history | %s", type(e).__name__)
+        history = []
+
+    logger.info("chat request | conversation=%s | message_length=%d | history_messages=%d",
+                conversation_id[:8], len(req.message), len(history))
 
     result = answer_question(req.message, history)
 
@@ -71,6 +82,12 @@ def chat(request: Request, req: ChatRequest):
             detail="The assistant is temporarily unavailable. Please try again shortly.",
         )
 
+    try:
+        db.save_message(conversation_id, "user", req.message)
+        db.save_message(conversation_id, "assistant", result["reply"])
+    except Exception as e:
+        logger.error("could not save messages | %s", type(e).__name__)
+
     logger.info("chat ok | type=%s | time=%ss | tokens=%s",
                 result["response_type"], result["response_time"], result["tokens_used"])
-    return result
+    return {**result, "conversation_id": conversation_id}

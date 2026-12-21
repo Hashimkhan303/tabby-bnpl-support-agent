@@ -7,3 +7,6 @@ python-dotenv
 fastapi
 uvicorn
 slowapi
+psycopg[binary]
+notepad app\db.py
+psycopg[binary]
