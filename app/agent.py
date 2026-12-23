@@ -32,9 +32,12 @@ def get_client():
         key = config.get_api_key()
         if not key:
             raise RuntimeError("GROQ_API_KEY is not set")
-        _client = Groq(api_key=key)
+        _client = Groq(
+            api_key=key,
+            timeout=config.REQUEST_TIMEOUT_SECONDS,
+            max_retries=config.MAX_RETRIES,
+        )
     return _client
-
 
 tools = [
     {

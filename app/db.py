@@ -10,8 +10,7 @@ def get_connection():
     url = os.getenv("DATABASE_URL")
     if not url:
         raise RuntimeError("DATABASE_URL is missing. Add it to your .env file.")
-    return psycopg.connect(url)
-
+    return psycopg.connect(url, connect_timeout=10)
 
 def init_db():
     """Creates the messages table if it doesn't exist yet."""
