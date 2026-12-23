@@ -2,3 +2,4 @@
 __pycache__/
 conversation_log.csv
 .venv/
+.pytest_cache/
