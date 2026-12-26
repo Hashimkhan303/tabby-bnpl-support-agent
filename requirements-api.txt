@@ -1,0 +1,8 @@
+groq
+scikit-learn
+numpy
+python-dotenv
+fastapi
+uvicorn
+slowapi
+psycopg[binary]
