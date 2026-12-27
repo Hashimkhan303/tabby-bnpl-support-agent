@@ -1,12 +1,8 @@
-streamlit
 groq
 scikit-learn
-pandas
 numpy
 python-dotenv
 fastapi
 uvicorn
 slowapi
-psycopg[binary]
-notepad app\db.py
 psycopg[binary]
