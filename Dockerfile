@@ -1,5 +1,6 @@
 FROM python:3.12-slim
 
+RUN useradd -m -u 1000 user
 WORKDIR /code
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
@@ -8,8 +9,11 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 COPY requirements-api.txt .
 RUN pip install --no-cache-dir -r requirements-api.txt
 
-COPY app ./app
-COPY data ./data
+COPY --chown=user app ./app
+COPY --chown=user data ./data
+RUN chown user /code
+
+USER user
 
 EXPOSE 8000
 

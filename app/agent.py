@@ -92,15 +92,17 @@ def get_relevant_facts(question, top_k=3):
 
 
 def log_interaction(question, response_type, answer, response_time=None, tokens_used=None):
-    file_exists = LOG_FILE.is_file()
-    with open(LOG_FILE, mode="a", newline="", encoding="utf-8") as f:
-        writer = csv.writer(f)
-        if not file_exists:
-            writer.writerow(["timestamp", "question", "response_type", "answer",
-                             "response_time_sec", "tokens_used"])
-        writer.writerow([datetime.now().isoformat(), question, response_type,
-                         answer, response_time, tokens_used])
-
+    try:
+        file_exists = LOG_FILE.is_file()
+        with open(LOG_FILE, mode="a", newline="", encoding="utf-8") as f:
+            writer = csv.writer(f)
+            if not file_exists:
+                writer.writerow(["timestamp", "question", "response_type", "answer",
+                                 "response_time_sec", "tokens_used"])
+            writer.writerow([datetime.now().isoformat(), question, response_type,
+                             answer, response_time, tokens_used])
+    except OSError:
+        pass  # a logging problem must never break an answer
 
 def answer_question(message: str, history: list) -> dict:
     """
