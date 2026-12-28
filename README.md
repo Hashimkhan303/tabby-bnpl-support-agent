@@ -1,5 +1,5 @@
 # \# BNPL Support AI Agent
-
+**Live API docs:** https://tabby-bnpl-support-agent.vercel.app/docs
 # 
 
 # A customer-support AI agent for a Buy Now Pay Later (BNPL) service. It answers general policy questions from a knowledge base (RAG) and escalates account-specific questions to human support.
