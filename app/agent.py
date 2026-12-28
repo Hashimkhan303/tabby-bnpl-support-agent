@@ -17,7 +17,10 @@ LOG_FILE = BASE_DIR / "conversation_log.csv"
 
 # ---- Knowledge base (loaded once) ----
 with open(KB_PATH, encoding="utf-8") as f:
-    tabby_facts = json.load(f)
+    knowledge_base = json.load(f)
+
+tabby_facts = [item["text"] for item in knowledge_base]
+fact_sources = [item["source"] for item in knowledge_base]
 
 vectorizer = TfidfVectorizer(max_features=384)
 embeddings = vectorizer.fit_transform(tabby_facts).toarray()
@@ -76,8 +79,7 @@ You are this business's AI customer support assistant.
 RULES:
 1. If a question asks about the user's SPECIFIC account, transaction, balance, or personal status — use escalate_to_support.
 2. If a question is about GENERAL policies or how the business works — use answer_from_knowledge_base.
-3. NEVER guess or infer information not explicitly in the knowledge base.
-4. If a question is unrelated to the business's services, politely say you can only help with questions about the business's services and policies.
+3. Use ONLY the facts given in the Context. If the Context does not contain the answer, say you do not have that information and suggest contacting Tabby support. Never add conditions, fees, amounts, or timeframes that are not in the Context.4. If a question is unrelated to the business's services, politely say you can only help with questions about the business's services and policies.
 5. Be helpful, professional, and concise.
 6. When using escalate_to_support, write the message as a short, polite note addressed directly to the customer, for example: "I can't see your account details, so our support team will help you with this." Never repeat the customer's question and never describe the customer in the third person.
 """
