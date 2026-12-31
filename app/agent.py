@@ -22,7 +22,7 @@ with open(KB_PATH, encoding="utf-8") as f:
 tabby_facts = [item["text"] for item in knowledge_base]
 fact_sources = [item["source"] for item in knowledge_base]
 
-vectorizer = TfidfVectorizer(max_features=384)
+vectorizer =vectorizer = TfidfVectorizer(stop_words="english", ngram_range=(1, 2), sublinear_tf=True)
 embeddings = vectorizer.fit_transform(tabby_facts).toarray()
 
 # ---- Groq client (created on first use) ----
@@ -86,7 +86,7 @@ RULES:
 """
 
 
-def get_relevant_facts(question, top_k=3):
+def get_relevant_facts(question, top_k=5):
     """Returns a list of (fact_id, fact_text) for the best matches."""
     question_vector = vectorizer.transform([question]).toarray()[0]
     similarities = cosine_similarity([question_vector], embeddings)[0]
