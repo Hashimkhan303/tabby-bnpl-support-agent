@@ -1,12 +1,13 @@
 import csv
 import json
+import re
 import time
 from datetime import datetime
 from pathlib import Path
 
 import numpy as np
 from groq import Groq
-from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.feature_extraction.text import ENGLISH_STOP_WORDS, TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 from app import config
@@ -22,7 +23,31 @@ with open(KB_PATH, encoding="utf-8") as f:
 tabby_facts = [item["text"] for item in knowledge_base]
 fact_sources = [item["source"] for item in knowledge_base]
 
-vectorizer =vectorizer = TfidfVectorizer(stop_words="english", ngram_range=(1, 2), sublinear_tf=True)
+
+def _stem(word):
+    """Very simple stemmer so plan/plans, see/sees, decline/declined match."""
+    if len(word) > 3:
+        for suffix in ("ing", "ed", "s"):
+            if word.endswith(suffix):
+                word = word[: -len(suffix)]
+                break
+    if len(word) > 4 and word.endswith("e"):
+        word = word[:-1]
+    return word
+
+
+def tokenize(text):
+    words = re.findall(r"[a-z0-9]+", text.lower())
+    return [_stem(w) for w in words if w not in ENGLISH_STOP_WORDS]
+
+
+vectorizer = TfidfVectorizer(
+    tokenizer=tokenize,
+    lowercase=False,
+    token_pattern=None,
+    ngram_range=(1, 2),
+    sublinear_tf=True,
+)
 embeddings = vectorizer.fit_transform(tabby_facts).toarray()
 
 # ---- Groq client (created on first use) ----
@@ -41,6 +66,7 @@ def get_client():
             max_retries=config.MAX_RETRIES,
         )
     return _client
+
 
 tools = [
     {
@@ -106,6 +132,7 @@ def log_interaction(question, response_type, answer, response_time=None, tokens_
                              answer, response_time, tokens_used])
     except OSError:
         pass  # a logging problem must never break an answer
+
 
 def answer_question(message: str, history: list) -> dict:
     """

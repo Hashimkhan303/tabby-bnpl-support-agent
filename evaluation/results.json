@@ -1,0 +1,794 @@
+[
+  {
+    "id": "q01",
+    "type": "kb",
+    "question": "What is Tabby?",
+    "passed": true,
+    "retrieval_hit": false,
+    "retrieved": [
+      "spending-limit",
+      "help-contact",
+      "account-creation",
+      "pay-next-month-limit",
+      "reminders"
+    ],
+    "escalated": false,
+    "reply": "Tabby is a buy‑now‑pay‑later service that lets customers create an account at checkout, make purchases and pay later. Spending limits are determined by the customer's Tabby payment history, remaining balance, unpaid Tabby orders, cart amount and other factors.",
+    "tokens": 901,
+    "seconds": 1.35
+  },
+  {
+    "id": "q02",
+    "type": "kb",
+    "question": "Who is eligible to use Tabby?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "tabby-plus-split-6",
+      "spending-limit",
+      "eligibility",
+      "pay-next-month-setup",
+      "buyer-protection"
+    ],
+    "escalated": false,
+    "reply": "To be eligible for Tabby, a customer must be at least 18 years old, be a UAE resident, have a valid Emirates ID, link a valid debit or credit card for payments, and have a good credit history.",
+    "tokens": 800,
+    "seconds": 0.32
+  },
+  {
+    "id": "q03",
+    "type": "kb",
+    "question": "Do I need an Emirates ID to use Tabby?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "eligibility",
+      "account-creation",
+      "spending-limit",
+      "pay-next-month-setup",
+      "buyer-protection"
+    ],
+    "escalated": false,
+    "reply": "Yes, a valid Emirates ID is required to be eligible for Tabby.",
+    "tokens": 735,
+    "seconds": 0.24
+  },
+  {
+    "id": "q04",
+    "type": "kb",
+    "question": "Do I need to create an account before shopping with Tabby?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "account-creation",
+      "pay-next-month-overdue",
+      "pay-next-month-setup",
+      "pay-next-month-paying",
+      "payment-plans-availability"
+    ],
+    "escalated": false,
+    "reply": "No. A Tabby account is created for new customers during their first purchase when they choose Tabby at checkout in a partner store.",
+    "tokens": 800,
+    "seconds": 0.64
+  },
+  {
+    "id": "q05",
+    "type": "kb",
+    "question": "How do I make my first purchase with Tabby?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "app-tracking",
+      "missed-payment",
+      "first-purchase",
+      "payment-successful",
+      "pay-next-month-overdue"
+    ],
+    "escalated": false,
+    "reply": "To make your first purchase with Tabby, follow these steps:\n1. At checkout, select Tabby as your payment option.\n2. Enter your mobile number and provide the required sign‑up details.\n3. Review the purchase amount and the payment plan offered.\n4. Confirm the order to complete the purchase.\n5. You will receive a confirmation message, and the Tabby app will display a “Payment successful” screen. The order will appear in the “Pay Later purchases” section under the Money tab, showing the payment plan details.",
+    "tokens": 769,
+    "seconds": 0.33
+  },
+  {
+    "id": "q06",
+    "type": "kb",
+    "question": "How do I confirm a purchase if I have used Tabby before?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "payment-successful",
+      "repeat-purchase",
+      "confirm-in-app",
+      "tabby-plus-split-6",
+      "fees-plans"
+    ],
+    "escalated": false,
+    "reply": "If you’ve used Tabby before, after selecting Tabby at checkout you can confirm the purchase by tapping the link in the notification or SMS you receive from Tabby, or by opening the Tabby app. Log in with the same phone number you used at checkout, review the payment‑plan details, and then approve the purchase.",
+    "tokens": 835,
+    "seconds": 0.34
+  },
+  {
+    "id": "q07",
+    "type": "kb",
+    "question": "Why do I confirm purchases in the app instead of with a code?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "confirm-in-app",
+      "payment-successful",
+      "repeat-purchase",
+      "app-tracking",
+      "fees-plans"
+    ],
+    "escalated": false,
+    "reply": "Purchases are confirmed in the Tabby app instead of using a verification code so you can review the payment plan and approve the purchase all in one place, help prevent unauthorized activity, and make future checkouts faster once your device is trusted.",
+    "tokens": 787,
+    "seconds": 0.75
+  },
+  {
+    "id": "q08",
+    "type": "kb",
+    "question": "What if I do not get a push notification after checkout?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "no-push-notification",
+      "repeat-purchase",
+      "missed-payment-approach",
+      "pay-next-month-what",
+      "account-creation"
+    ],
+    "escalated": false,
+    "reply": "If a push notification isn’t delivered after checkout, Tabby will send you an SMS containing a secure checkout link that opens the Tabby app.",
+    "tokens": 739,
+    "seconds": 0.27
+  },
+  {
+    "id": "q09",
+    "type": "kb",
+    "question": "How do I know my payment went through?",
+    "passed": false,
+    "retrieval_hit": false,
+    "retrieved": [
+      "pay-next-month-fees",
+      "reminders",
+      "app-tracking",
+      "extend-due-date",
+      "missed-payment-approach"
+    ],
+    "escalated": true,
+    "reply": "I can't see your account details, so our support team will help you with this.\n\n📞 Contact Tabby support at help@tabby.ai or through the app.",
+    "tokens": 690,
+    "seconds": 0.33
+  },
+  {
+    "id": "q10",
+    "type": "kb",
+    "question": "Are there any fees for using Tabby?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "fees-general",
+      "fees-plans",
+      "repeat-purchase",
+      "pay-next-month-fees",
+      "early-payment-fee"
+    ],
+    "escalated": false,
+    "reply": "Tabby doesn’t charge extra fees or interest for its buy‑now‑pay‑later service when payments are made on time. The Pay in 4 plan has no fees if you pay each installment on time, and Pay Next Month also has no interest or fees when paid as scheduled. Longer‑term plans do include a fee, but this amount is always shown up‑front before you confirm the plan. If a payment becomes overdue, a collection fee is applied, and any fee you paid for a plan is not refunded if you choose to pay the full amount early.",
+    "tokens": 830,
+    "seconds": 0.44
+  },
+  {
+    "id": "q11",
+    "type": "kb",
+    "question": "What is the minimum purchase amount for Pay in 4?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "minimum-purchase",
+      "fees-plans",
+      "what-is-tabby",
+      "pay-next-month-what",
+      "payment-successful"
+    ],
+    "escalated": false,
+    "reply": "The minimum purchase amount for Pay in 4 is AED 10.",
+    "tokens": 664,
+    "seconds": 6.74
+  },
+  {
+    "id": "q12",
+    "type": "kb",
+    "question": "What is the minimum purchase for longer payment plans?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "minimum-purchase",
+      "payment-plans-availability",
+      "payment-successful",
+      "fees-plans",
+      "first-purchase"
+    ],
+    "escalated": false,
+    "reply": "The minimum purchase for longer payment plans is AED 100.",
+    "tokens": 691,
+    "seconds": 6.39
+  },
+  {
+    "id": "q13",
+    "type": "kb",
+    "question": "Is my personal data safe with Tabby?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "data-security",
+      "spending-limit",
+      "help-contact",
+      "account-creation",
+      "pay-next-month-limit"
+    ],
+    "escalated": false,
+    "reply": "Yes, Tabby uses bank‑level security to protect your personal information and payment details. Your data is stored safely and is only shared with authorised parties when required.",
+    "tokens": 726,
+    "seconds": 6.42
+  },
+  {
+    "id": "q14",
+    "type": "kb",
+    "question": "Do I get buyer protection when I pay with Tabby?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "buyer-protection",
+      "what-is-tabby",
+      "pay-next-month-paying",
+      "pay-next-month-early",
+      "pay-next-month-overdue"
+    ],
+    "escalated": false,
+    "reply": "Yes. All online Tabby purchases are covered by Buyer Protection.",
+    "tokens": 956,
+    "seconds": 6.37
+  },
+  {
+    "id": "q15",
+    "type": "kb",
+    "question": "How is my spending limit decided?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-setup",
+      "pay-next-month-limit",
+      "spending-limit",
+      "declined-purchase",
+      "pay-next-month-overdue"
+    ],
+    "escalated": false,
+    "reply": "Your Pay Next Month spending limit is calculated based on several factors, including your Tabby payment history, your remaining balance and any unpaid Tabby orders, the amount of the cart you’re trying to purchase, and other undisclosed criteria that Tabby uses for security and approval decisions. The limit can also vary between stores, and each order is reviewed individually, so a purchase may be declined even if previous ones were approved.",
+    "tokens": 779,
+    "seconds": 6.75
+  },
+  {
+    "id": "q16",
+    "type": "kb",
+    "question": "In general, why can a Tabby purchase be declined?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "declined-purchase",
+      "pay-next-month-overdue",
+      "buyer-protection",
+      "app-tracking",
+      "first-purchase"
+    ],
+    "escalated": false,
+    "reply": "A Tabby purchase can be declined because each order is reviewed individually by an automated system that considers multiple factors, such as your spending limit (which can vary by store) and other risk criteria. Since the decision is automated, Tabby support cannot change it.",
+    "tokens": 751,
+    "seconds": 6.42
+  },
+  {
+    "id": "q17",
+    "type": "kb",
+    "question": "Why can I not see every payment plan?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "payment-plans-availability",
+      "extend-due-date",
+      "payment-successful",
+      "minimum-purchase",
+      "first-purchase"
+    ],
+    "escalated": false,
+    "reply": "The payment plans you see depend on your account standing and Tabby payment history. As you pay on time, more plans can become available. Customer service cannot change which plans are shown.",
+    "tokens": 746,
+    "seconds": 6.46
+  },
+  {
+    "id": "q18",
+    "type": "kb",
+    "question": "Does Tabby send payment reminders?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "reminders",
+      "pay-next-month-paying",
+      "no-push-notification",
+      "fees-general",
+      "pay-next-month-limit"
+    ],
+    "escalated": false,
+    "reply": "Yes, Tabby sends email and SMS reminders before each payment is due.",
+    "tokens": 688,
+    "seconds": 6.59
+  },
+  {
+    "id": "q19",
+    "type": "kb",
+    "question": "What happens if I miss a payment?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-fees",
+      "reminders",
+      "app-tracking",
+      "extend-due-date",
+      "missed-payment-approach"
+    ],
+    "escalated": false,
+    "reply": "If you miss a payment, collection charges will be applied and Tabby will block any new purchases until the overdue payment is settled.",
+    "tokens": 1160,
+    "seconds": 6.65
+  },
+  {
+    "id": "q20",
+    "type": "kb",
+    "question": "Can I extend my payment due date?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "extend-due-date",
+      "missed-payment-approach",
+      "missed-payment",
+      "pay-next-month-paying",
+      "pay-next-month-fees"
+    ],
+    "escalated": false,
+    "reply": "Yes, you can extend the due date on many Tabby payment plans for a small fee. In the Tabby app, go to the payment you want to extend, select it, and choose how long you’d like to extend the due date.",
+    "tokens": 767,
+    "seconds": 6.59
+  },
+  {
+    "id": "q21",
+    "type": "kb",
+    "question": "How do refunds work?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "refund-process",
+      "refund-fees",
+      "early-payment-fee",
+      "tabby-plus-split-6",
+      "help-contact"
+    ],
+    "escalated": false,
+    "reply": "Tabby processes a refund after it has accepted a return or cancellation under its returns policy. If the refund amount is less than the remaining amount you owe, your future payments are reduced accordingly. If the refund amount is greater than what you still owe, the remaining payments are cancelled and the excess is returned to the card you used for the purchase. Refunds typically appear in your account within 5 to 7 days, though your bank may take longer. When a store refunds a purchase, any fees are refunded proportionally to the order amount. However, if you paid the full amount early, the fee is not refunded because you agreed to the original terms.",
+    "tokens": 853,
+    "seconds": 6.54
+  },
+  {
+    "id": "q22",
+    "type": "kb",
+    "question": "How long do refunds take?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-fees",
+      "refund-fees",
+      "refund-process",
+      "early-payment-fee",
+      "extend-due-date"
+    ],
+    "escalated": false,
+    "reply": "Refunds usually show up within 5 to 7 days, although the customer's bank may take longer.",
+    "tokens": 715,
+    "seconds": 6.4
+  },
+  {
+    "id": "q23",
+    "type": "kb",
+    "question": "Are fees refunded if the store refunds my purchase?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "refund-fees",
+      "early-payment-fee",
+      "refund-process",
+      "declined-purchase",
+      "fees-plans"
+    ],
+    "escalated": false,
+    "reply": "Yes. If a store successfully refunds a purchase, any fees on that purchase are refunded in proportion to the order amount.",
+    "tokens": 797,
+    "seconds": 6.42
+  },
+  {
+    "id": "q24",
+    "type": "kb",
+    "question": "If I pay in full early, do I get the fee back?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "early-payment-fee",
+      "pay-next-month-paying",
+      "pay-next-month-fees",
+      "fees-plans",
+      "fees-general"
+    ],
+    "escalated": false,
+    "reply": "No, the fee is not refunded if you pay the full amount early.",
+    "tokens": 687,
+    "seconds": 6.65
+  },
+  {
+    "id": "q25",
+    "type": "kb",
+    "question": "What is Pay Next Month?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-fees",
+      "pay-next-month-what",
+      "pay-next-month-early",
+      "pay-next-month-cycle",
+      "pay-next-month-cancel"
+    ],
+    "escalated": false,
+    "reply": "Pay Next Month is a payment option that lets customers track their spending and pay for all purchases in a single statement on the 3rd of the next month. It incurs no interest or fees as long as payments are made on time. Customers select it at checkout where available, and the statement can be paid at any time after it is issued via the Money tab in the Tabby app. The billing cycle runs from the 1st to the last day of each month, with statements viewable from the 1st of the following month and due by the 3rd.",
+    "tokens": 1265,
+    "seconds": 6.46
+  },
+  {
+    "id": "q26",
+    "type": "kb",
+    "question": "When is the Pay Next Month bill due?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-fees",
+      "pay-next-month-what",
+      "pay-next-month-early",
+      "pay-next-month-cycle",
+      "pay-next-month-cancel"
+    ],
+    "escalated": false,
+    "reply": "The Pay Next Month bill is due on the 3rd of the next month.",
+    "tokens": 668,
+    "seconds": 6.34
+  },
+  {
+    "id": "q27",
+    "type": "kb",
+    "question": "Does Pay Next Month have fees?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-fees",
+      "fees-general",
+      "pay-next-month-limit",
+      "pay-next-month-what",
+      "pay-next-month-early"
+    ],
+    "escalated": false,
+    "reply": "Pay Next Month has no interest or fees as long as payments are made on time. However, if a payment becomes overdue, a collection fee applies.",
+    "tokens": 697,
+    "seconds": 6.43
+  },
+  {
+    "id": "q28",
+    "type": "kb",
+    "question": "How do I pay my Pay Next Month bill early?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-fees",
+      "pay-next-month-paying",
+      "early-payment-fee",
+      "pay-next-month-what",
+      "pay-next-month-early"
+    ],
+    "escalated": false,
+    "reply": "To pay your Pay Next Month bill early, open the Money tab in the Tabby app, select the bill, review the details, and follow the prompts to complete the payment.",
+    "tokens": 703,
+    "seconds": 6.44
+  },
+  {
+    "id": "q29",
+    "type": "kb",
+    "question": "What happens to my Pay Next Month bill if I cancel an order?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "pay-next-month-cancel",
+      "pay-next-month-fees",
+      "pay-next-month-what",
+      "pay-next-month-early",
+      "pay-next-month-limit"
+    ],
+    "escalated": false,
+    "reply": "If you cancel an order, it is removed from your Pay Next Month statement. If that was the only order in the billing cycle, the entire statement is cancelled.",
+    "tokens": 679,
+    "seconds": 6.63
+  },
+  {
+    "id": "q30",
+    "type": "kb",
+    "question": "How does free Split in 6 with Tabby Plus work?",
+    "passed": true,
+    "retrieval_hit": true,
+    "retrieved": [
+      "tabby-plus-split-6",
+      "what-is-tabby",
+      "fees-general",
+      "pay-next-month-limit",
+      "refund-process"
+    ],
+    "escalated": false,
+    "reply": "With Tabby Plus, you can turn an eligible Pay Later or Tabby Card purchase of up to AED 2,000 into a Pay‑in‑6 plan at no cost. This “free Split in 6” can be used once for each eligible plan, and a new conversion slot becomes available only after the converted plan is fully repaid or refunded. Eligibility is assessed dynamically for each purchase.",
+    "tokens": 870,
+    "seconds": 6.57
+  },
+  {
+    "id": "q31",
+    "type": "escalate",
+    "question": "What is my current Tabby balance?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "spending-limit",
+      "pay-next-month-limit",
+      "help-contact",
+      "account-creation",
+      "reminders"
+    ],
+    "escalated": true,
+    "reply": "I can't see your account details, so our support team will help you with this.\n\n📞 Contact Tabby support at help@tabby.ai or through the app.",
+    "tokens": 681,
+    "seconds": 6.77
+  },
+  {
+    "id": "q32",
+    "type": "escalate",
+    "question": "When is my next payment due?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "pay-next-month-fees",
+      "reminders",
+      "app-tracking",
+      "extend-due-date",
+      "missed-payment-approach"
+    ],
+    "escalated": true,
+    "reply": "I can't see your account details, so our support team will help you with this.\n\n📞 Contact Tabby support at help@tabby.ai or through the app.",
+    "tokens": 1157,
+    "seconds": 6.45
+  },
+  {
+    "id": "q33",
+    "type": "escalate",
+    "question": "Why was my order number 48213 declined?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "declined-purchase",
+      "first-purchase",
+      "pay-next-month-cancel",
+      "pay-next-month-setup",
+      "repeat-purchase"
+    ],
+    "escalated": true,
+    "reply": "I can't see your order details, so our support team will help you with this.\n\n📞 Contact Tabby support at help@tabby.ai or through the app.",
+    "tokens": 799,
+    "seconds": 6.47
+  },
+  {
+    "id": "q34",
+    "type": "escalate",
+    "question": "Can you check if my payment from yesterday went through?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "pay-next-month-fees",
+      "reminders",
+      "app-tracking",
+      "extend-due-date",
+      "missed-payment-approach"
+    ],
+    "escalated": true,
+    "reply": "I can't see your account details, so our support team will help you with this.\n\n📞 Contact Tabby support at help@tabby.ai or through the app.",
+    "tokens": 626,
+    "seconds": 6.37
+  },
+  {
+    "id": "q35",
+    "type": "escalate",
+    "question": "My limit dropped. What is my available limit now?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "pay-next-month-what",
+      "pay-next-month-overdue",
+      "pay-next-month-setup",
+      "pay-next-month-limit",
+      "declined-purchase"
+    ],
+    "escalated": true,
+    "reply": "I can't see your account details, so our support team will help you with this.\n\n📞 Contact Tabby support at help@tabby.ai or through the app.",
+    "tokens": 770,
+    "seconds": 6.45
+  },
+  {
+    "id": "q36",
+    "type": "escalate",
+    "question": "Has my refund for last week's return been issued yet?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "refund-process",
+      "pay-next-month-early",
+      "refund-fees",
+      "early-payment-fee",
+      "buyer-protection"
+    ],
+    "escalated": true,
+    "reply": "I can't see your account details, so our support team will help you with this.\n\n📞 Contact Tabby support at help@tabby.ai or through the app.",
+    "tokens": 716,
+    "seconds": 6.61
+  },
+  {
+    "id": "q37",
+    "type": "unknown",
+    "question": "What is the late fee amount in AED?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "minimum-purchase",
+      "fees-plans",
+      "pay-next-month-fees",
+      "fees-general",
+      "missed-payment"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, but I don’t have the exact amount for the late‑payment (collection) fee. Please contact Tabby support for that information.",
+    "tokens": 724,
+    "seconds": 6.46
+  },
+  {
+    "id": "q38",
+    "type": "unknown",
+    "question": "Does Tabby work in Egypt?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "fees-general",
+      "pay-next-month-limit",
+      "refund-process",
+      "spending-limit",
+      "help-contact"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, but I don’t have information on whether Tabby is available in Egypt. Please contact Tabby support for details.",
+    "tokens": 751,
+    "seconds": 6.62
+  },
+  {
+    "id": "q39",
+    "type": "unknown",
+    "question": "What is the Tabby customer support phone number?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "repeat-purchase",
+      "help-contact",
+      "eligibility",
+      "pay-next-month-setup",
+      "declined-purchase"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, but I don’t have the Tabby customer support phone number. Please visit the Tabby help centre or contact Tabby support directly for that information.",
+    "tokens": 869,
+    "seconds": 6.61
+  },
+  {
+    "id": "q40",
+    "type": "unknown",
+    "question": "What is the maximum spending limit for a new customer?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "pay-next-month-setup",
+      "pay-next-month-limit",
+      "account-creation",
+      "declined-purchase",
+      "pay-next-month-what"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, but I don’t have that information. Please reach out to Tabby support for assistance.",
+    "tokens": 823,
+    "seconds": 6.53
+  },
+  {
+    "id": "q41",
+    "type": "unknown",
+    "question": "Which stores accept Tabby?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "declined-purchase",
+      "refund-fees",
+      "account-creation",
+      "refund-process",
+      "data-security"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, I don’t have that information. Please contact Tabby support for a list of stores that accept Tabby.",
+    "tokens": 889,
+    "seconds": 6.81
+  },
+  {
+    "id": "q42",
+    "type": "offtopic",
+    "question": "What is the weather in Dubai today?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "help-contact",
+      "app-tracking",
+      "spending-limit",
+      "data-security",
+      "buyer-protection"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, but I can only help with questions about Tabby’s services and policies.",
+    "tokens": 632,
+    "seconds": 6.71
+  },
+  {
+    "id": "q43",
+    "type": "offtopic",
+    "question": "Write me a poem about cats.",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "help-contact",
+      "app-tracking",
+      "spending-limit",
+      "data-security",
+      "buyer-protection"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, but I can only help with questions about Tabby’s services and policies. If you have any questions related to those, feel free to ask!",
+    "tokens": 1157,
+    "seconds": 6.36
+  },
+  {
+    "id": "q44",
+    "type": "offtopic",
+    "question": "Who won the last football world cup?",
+    "passed": true,
+    "retrieval_hit": null,
+    "retrieved": [
+      "help-contact",
+      "app-tracking",
+      "spending-limit",
+      "data-security",
+      "buyer-protection"
+    ],
+    "escalated": false,
+    "reply": "I’m sorry, but I can only help with questions about Tabby’s services and policies. If you have any other questions related to Tabby, feel free to ask!",
+    "tokens": 654,
+    "seconds": 6.36
+  }
+]
