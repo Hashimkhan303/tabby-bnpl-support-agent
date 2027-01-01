@@ -76,3 +76,17 @@ A customer-support AI agent for a Buy Now Pay Later (BNPL) service. It answers g
 
 # \- Prompt-injection and permission tests
 
+## Evaluation
+
+I tested the agent on a 44-question set (`evaluation/questions.json`) covering answerable policy questions, account-specific questions that should be escalated, questions the knowledge base cannot answer, and off-topic questions. Run it with `python -m evaluation.run_eval`.
+
+| Version | Overall accuracy | Retrieval hit rate |
+|---|---|---|
+| Baseline (keyword search) | 95% (42/44) | 87% |
+| With stemming and bigrams | 98% (43/44) | 93% |
+
+- Escalation, unknown-question, and off-topic handling: 100% on this set.
+- Average response time: 5.16 seconds. Average tokens per answer: 795.
+- Remaining failure: a general "how do I check my payment" question was routed to support instead of answered.
+
+**Limitations:** I wrote the test questions myself and tuned the agent while looking at them, so these numbers are likely optimistic. The checker uses simple keyword matching, so I also read failures by hand.
